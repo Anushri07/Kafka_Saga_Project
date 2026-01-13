@@ -6,6 +6,7 @@
 
     <artifactId>core</artifactId>
     <version>1.0.0</version>
+    <packaging>jar</packaging>
     <dependencies>
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
